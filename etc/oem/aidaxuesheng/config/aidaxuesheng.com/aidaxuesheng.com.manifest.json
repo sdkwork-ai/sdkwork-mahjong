@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "aidaxuesheng",
+    "domain": "aidaxuesheng.com",
+    "bindingSha256": "a75d68f21094b366e1381beb6247f90a61b0d36df0ebc4c46763585c4a6665a1",
+    "bindingPath": "etc/oem/aidaxuesheng/oem.json"
+  },
+  "files": [
+    {
+      "file": "aidaxuesheng.com.sdkwork-mahjong-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "e4304f0d860caeab5319d0938a6c7b7c4c62cef8c8277e4a70f960fc5d33018c",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-mahjong-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "3de36f707f98299c3c4965c076af6d18e8902fab831c241012958034c6a3888b",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-mahjong-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "b80871e8b61fe9a72d0221804d1a9072633fcb5146f14a32ced458b7a95c256b",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-mahjong-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "1062277b2b3fd84514e08610166f1e010314a6f70ffa8b7dbabde8440060cc88",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-mahjong-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "c292a6fc175920cfb2ec36e6e61d30777121fd9158122ac3eb5788bc15dfb0b2",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-mahjong-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "c20b1e90e1542ca338b025f232fa3aa75b90a3e1b9893d19ebca54706a0c1d99",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-mahjong-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "de40c07ae1e96e0e41781a6021c3fe4aad1458de134dfe6a27f1306a647c5d7f",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-mahjong-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "a6ed11119185937f52e07df6b79cd98cc60b95318993982c720530e223917f80",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-mahjong-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "b351ebcf9c68d3be35261ce2bd694ef49d7c216172671da5e0d3ed71eede0f8b",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-mahjong-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "50a56a97717bf7596724b18986f9f38d8e9149dee927fc1865930b69d21d984e",
+      "surfaceId": "sdkwork-mahjong-pc"
+    }
+  ]
+}

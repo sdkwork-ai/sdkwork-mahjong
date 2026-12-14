@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "birdcoder",
+    "domain": "birdcoder.com",
+    "bindingSha256": "9552b46d963bb6d1477efa592374a81751abb65652b53d72f65e69c182760e9c",
+    "bindingPath": "etc/oem/birdcoder/oem.json"
+  },
+  "files": [
+    {
+      "file": "birdcoder.com.sdkwork-mahjong-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "e4e27ea80b479440387db55e1d99a5ef5d4e7ea068c5303c64ee7fe006550f03",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mahjong-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "cb8f2a97f749bd5c773ac6047dcd8e1788cb976e6edd45ba7ee782e19dd28592",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mahjong-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "576081ccac3d502239377ebea4a11fe748b12d4acad5de65249f0f6bf140eed7",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mahjong-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "f76e1dfea41cf79c4b5290d58db65a1e57fc83696b00764a0cb1536777fcc44a",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mahjong-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "b315fbaebba89b1820e78b3e2427a56aca43056c6ad36cb42df7cd03e0ac1880",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mahjong-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "41e672f545f77c87a80b7692bf32d74d4c283e935f8b876b9f949b64f2298d7f",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mahjong-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "2611efc95acd26132dd03d3a479b10fa1da27df4a48547264bb3339c7f5a9c80",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mahjong-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "43eed78c1c31b17aa1d8ac8d11cc0ce4d5c91518f0aeaf88ffe624dc621b4026",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mahjong-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "a38a8280e9f32da3372a0653bf95b42325410b9679b956c28d208f88ec0bdd04",
+      "surfaceId": "sdkwork-mahjong-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-mahjong-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "89db81b3513bbdcc7e6614df4b497ab50a3da288f0ab09ac76c3b87aeeebca51",
+      "surfaceId": "sdkwork-mahjong-pc"
+    }
+  ]
+}
