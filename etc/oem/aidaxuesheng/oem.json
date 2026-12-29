@@ -75,8 +75,8 @@
   },
   "surfaces": {
     "sdkwork-mahjong-pc": {
-      "deployApplicationId": "390908760979148800",
-      "deployApplicationUuid": "62fa2c0d-c781-4ef2-8098-845cfaa67fde"
+      "deployApplicationId": "396341468723154944",
+      "deployApplicationUuid": "f5b50ea3-e22f-486a-bfaa-60ec3d347324"
     }
   },
   "tokens": {
@@ -86,7 +86,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390908760987537408",
-    "deployApplicationUuid": "6cedc500-b4e9-4060-88c9-d0a398b5d598"
+    "deployApplicationId": "396341471176822784",
+    "deployApplicationUuid": "63bcb050-63cc-4c6b-a683-f7ce013dc238"
   }
 }

@@ -4,7 +4,7 @@
   "oem": {
     "key": "aidaxuesheng",
     "domain": "aidaxuesheng.com",
-    "bindingSha256": "a75d68f21094b366e1381beb6247f90a61b0d36df0ebc4c46763585c4a6665a1",
+    "bindingSha256": "c5857cde08b40a26f50664918222fec3cc1065cb1522d20b3af33cc86ae152b3",
     "bindingPath": "etc/oem/aidaxuesheng/oem.json"
   },
   "files": [
@@ -13,7 +13,7 @@
       "format": "vite",
       "profileId": "cloud.demo",
       "runtimeTarget": "browser",
-      "sha256": "e4304f0d860caeab5319d0938a6c7b7c4c62cef8c8277e4a70f960fc5d33018c",
+      "sha256": "22f303933337cd61524fb6721ce3886202931b5a40199467307f01f069c4179a",
       "surfaceId": "sdkwork-mahjong-pc"
     },
     {
@@ -21,7 +21,7 @@
       "format": "vite",
       "profileId": "cloud.development",
       "runtimeTarget": "browser",
-      "sha256": "3de36f707f98299c3c4965c076af6d18e8902fab831c241012958034c6a3888b",
+      "sha256": "c9fe83401b2155f00fe8bf0e3755cb059d75234d4bf58379fa495227fdc442c6",
       "surfaceId": "sdkwork-mahjong-pc"
     },
     {
@@ -29,7 +29,7 @@
       "format": "vite",
       "profileId": "cloud.production",
       "runtimeTarget": "browser",
-      "sha256": "b80871e8b61fe9a72d0221804d1a9072633fcb5146f14a32ced458b7a95c256b",
+      "sha256": "fa675bcfeeea7f2346fbfd8156ecb44f444f4770072706fd8e40b0ea83157af7",
       "surfaceId": "sdkwork-mahjong-pc"
     },
     {
@@ -37,7 +37,7 @@
       "format": "vite",
       "profileId": "cloud.staging",
       "runtimeTarget": "browser",
-      "sha256": "1062277b2b3fd84514e08610166f1e010314a6f70ffa8b7dbabde8440060cc88",
+      "sha256": "87163fffaf7f7eaacbb2d0648e2673265faa9f3e2d21d4ea3ec097da19b4fa83",
       "surfaceId": "sdkwork-mahjong-pc"
     },
     {
@@ -45,7 +45,7 @@
       "format": "vite",
       "profileId": "cloud.test",
       "runtimeTarget": "browser",
-      "sha256": "c292a6fc175920cfb2ec36e6e61d30777121fd9158122ac3eb5788bc15dfb0b2",
+      "sha256": "f5d3c235fd90725e6ce8a52570a54f58e99b33e26404b58c320e53779ce8abfe",
       "surfaceId": "sdkwork-mahjong-pc"
     },
     {
@@ -53,7 +53,7 @@
       "format": "vite",
       "profileId": "standalone.demo",
       "runtimeTarget": "browser",
-      "sha256": "c20b1e90e1542ca338b025f232fa3aa75b90a3e1b9893d19ebca54706a0c1d99",
+      "sha256": "79cddbc318f581cb6d7fdee807ada2c5f27c93a33114a93e1607cf312391e75d",
       "surfaceId": "sdkwork-mahjong-pc"
     },
     {
@@ -61,7 +61,7 @@
       "format": "vite",
       "profileId": "standalone.development",
       "runtimeTarget": "browser",
-      "sha256": "de40c07ae1e96e0e41781a6021c3fe4aad1458de134dfe6a27f1306a647c5d7f",
+      "sha256": "cbee56f79ce9e37420238f8df35228a3b1caaa56cc2bb3e33c0e9a189fc68093",
       "surfaceId": "sdkwork-mahjong-pc"
     },
     {
@@ -69,7 +69,7 @@
       "format": "vite",
       "profileId": "standalone.production",
       "runtimeTarget": "browser",
-      "sha256": "a6ed11119185937f52e07df6b79cd98cc60b95318993982c720530e223917f80",
+      "sha256": "05105b438fd6d319cced1e0f1b00e02f9fca7b637fd209e168742a212c5fde0d",
       "surfaceId": "sdkwork-mahjong-pc"
     },
     {
@@ -77,7 +77,7 @@
       "format": "vite",
       "profileId": "standalone.staging",
       "runtimeTarget": "browser",
-      "sha256": "b351ebcf9c68d3be35261ce2bd694ef49d7c216172671da5e0d3ed71eede0f8b",
+      "sha256": "861595134afdfe5aea0cf04ef2149c84de0d4548418a80b8526cdfcb9a3631a6",
       "surfaceId": "sdkwork-mahjong-pc"
     },
     {
@@ -85,7 +85,7 @@
       "format": "vite",
       "profileId": "standalone.test",
       "runtimeTarget": "browser",
-      "sha256": "50a56a97717bf7596724b18986f9f38d8e9149dee927fc1865930b69d21d984e",
+      "sha256": "762954c8b18158885b5a78d960b8c2f4515df8d97d65e9fa34626f2cbd4642cb",
       "surfaceId": "sdkwork-mahjong-pc"
     }
   ]
