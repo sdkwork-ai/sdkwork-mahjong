@@ -7,18 +7,6 @@
       "owner": "sdkwork-mahjong",
       "compliance_level": "L2",
       "lifecycle_status": "active"
-    },
-    {
-      "table_name": "mj_room",
-      "owner": "sdkwork-mahjong",
-      "compliance_level": "L2",
-      "lifecycle_status": "active"
-    },
-    {
-      "table_name": "mj_leaderboard",
-      "owner": "sdkwork-mahjong",
-      "compliance_level": "L2",
-      "lifecycle_status": "active"
     }
   ]
 }
